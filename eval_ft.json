@@ -1,0 +1,539 @@
+{
+  "n": 17,
+  "valid_json_pct": 100.0,
+  "stress_f1": 1.0,
+  "category_acc_pct": 88.2,
+  "groundedness_pct": 90.9,
+  "avg_latency_s": 6.83,
+  "quote_checked": 11,
+  "think_tag_leaks": 0,
+  "details": [
+    {
+      "input_text": "Indonesian mining contractor PT Bukit Makmur Mandiri Utama (BUMA) was downgraded to 'CC(idn)' after holders of its domestic Bond I, II, III, and Sukuk Ijarah I rejected proposals in December 2026 to extend maturities by roughly one year and cut cash coupons by two percentage points. Bond I holders also turned down a fallback plan extending Series B to 31 March 2027. All four creditor groups granted financial covenant waivers through 31 December 2026, but only Bond III holders agreed to extend the waiver through 31 December 2027.",
+      "gold": {
+        "issuer_name": "PT Bukit Makmur Mandiri Utama",
+        "issuer_type": "corporate",
+        "country": "Indonesia",
+        "stress_detected": true,
+        "stress_category": "maturity_wall",
+        "severity_score": 3,
+        "key_trigger_or_threshold": "rejected proposals in December 2026 to extend maturities",
+        "maturity_or_deadline": "31 March 2027",
+        "evidence_quote": "holders of its domestic Bond I, II, III, and Sukuk Ijarah I rejected proposals in December 2026 to extend maturities by roughly one year",
+        "analyst_summary": "BUMA was downgraded after failing to secure creditor approval for maturity extensions, despite obtaining temporary covenant waivers."
+      },
+      "raw_output": "{\"issuer_name\": \"PT Bukit Makmur Mandiri Utama\", \"issuer_type\": \"corporate\", \"country\": \"Indonesia\", \"stress_detected\": true, \"stress_category\": \"maturity_wall\", \"severity_score\": 4, \"key_trigger_or_threshold\": \"holders rejected proposals to extend maturities and cut coupons\", \"maturity_or_deadline\": \"31 December 2026\", \"evidence_quote\": \"holders of its domestic Bond I, II, III, and Sukuk Ijarah I rejected proposals in December 2026 to extend maturities by roughly one year and cut cash coupons by two percentage points.\", \"analyst_summary\": \"The issuer faces a maturity wall in December 2026 as bondholders reject extension proposals. Only Bond III holders agreed to extend waivers beyond the initial deadline.\"}",
+      "parsed": {
+        "issuer_name": "PT Bukit Makmur Mandiri Utama",
+        "issuer_type": "corporate",
+        "country": "Indonesia",
+        "stress_detected": true,
+        "stress_category": "maturity_wall",
+        "severity_score": 4,
+        "key_trigger_or_threshold": "holders rejected proposals to extend maturities and cut coupons",
+        "maturity_or_deadline": "31 December 2026",
+        "evidence_quote": "holders of its domestic Bond I, II, III, and Sukuk Ijarah I rejected proposals in December 2026 to extend maturities by roughly one year and cut cash coupons by two percentage points.",
+        "analyst_summary": "The issuer faces a maturity wall in December 2026 as bondholders reject extension proposals. Only Bond III holders agreed to extend waivers beyond the initial deadline."
+      },
+      "valid_schema": true,
+      "quote_exact_match": true,
+      "latency_s": 10.9
+    },
+    {
+      "input_text": "As of 11 December 2026, BUMA held an estimated USD 54 million in available cash (including roughly USD 11 million sitting in a debt service reserve account), leaving it short of approximately USD 200 million in debt coming due over the subsequent 12 months. Key near-term payments include IDR 201 billion (about USD 11 million) on Bond I Series B due 28 December 2026 and IDR 333 billion (about USD 19 million) on Bond II Series B due 8 October 2027, while EBITDA net leverage is projected to exceed 10x in 2026 versus 7.8x in 2025.",
+      "gold": {
+        "issuer_name": "PT Bukit Makmur Mandiri Utama",
+        "issuer_type": "corporate",
+        "country": "Indonesia",
+        "stress_detected": true,
+        "stress_category": "liquidity_shock",
+        "severity_score": 4,
+        "key_trigger_or_threshold": "USD 200 million in debt coming due over the subsequent 12 months",
+        "maturity_or_deadline": "28 December 2026",
+        "evidence_quote": "leaving it short of approximately USD 200 million in debt coming due over the subsequent 12 months",
+        "analyst_summary": "The company faces a significant liquidity shortfall with insufficient cash to cover upcoming debt maturities and projected high leverage."
+      },
+      "raw_output": "{\"issuer_name\": \"BUMA\", \"issuer_type\": \"quasi_sovereign\", \"country\": \"Indonesia\", \"stress_detected\": true, \"stress_category\": \"liquidity_shock\", \"severity_score\": 3, \"key_trigger_or_threshold\": \"available cash short of USD 200 million in debt\", \"maturity_or_deadline\": \"28 December 2026\", \"evidence_quote\": \"leaving it short of approximately USD 200 million in debt coming due over the subsequent 12 months.\", \"analyst_summary\": \"BUMA faces a liquidity shortfall against upcoming debt maturities. The entity's leverage is expected to rise in 2026.\"}",
+      "parsed": {
+        "issuer_name": "BUMA",
+        "issuer_type": "quasi_sovereign",
+        "country": "Indonesia",
+        "stress_detected": true,
+        "stress_category": "liquidity_shock",
+        "severity_score": 3,
+        "key_trigger_or_threshold": "available cash short of USD 200 million in debt",
+        "maturity_or_deadline": "28 December 2026",
+        "evidence_quote": "leaving it short of approximately USD 200 million in debt coming due over the subsequent 12 months.",
+        "analyst_summary": "BUMA faces a liquidity shortfall against upcoming debt maturities. The entity's leverage is expected to rise in 2026."
+      },
+      "valid_schema": true,
+      "quote_exact_match": true,
+      "latency_s": 7.41
+    },
+    {
+      "input_text": "State-owned postal operator Pos Indonesia was downgraded to 'RD(idn)' on 21 September 2026 following an uncured failure to pay an ijarah return installment when due. Separately, sukuk holders declined to approve a financial covenant waiver requested for the company's audited financial statements covering 2025 and 2026.",
+      "gold": {
+        "issuer_name": "Pos Indonesia",
+        "issuer_type": "quasi_sovereign",
+        "country": "Indonesia",
+        "stress_detected": true,
+        "stress_category": "covenant_breach",
+        "severity_score": 5,
+        "key_trigger_or_threshold": "uncured failure to pay an ijarah return installment",
+        "maturity_or_deadline": null,
+        "evidence_quote": "uncured failure to pay an ijarah return installment when due",
+        "analyst_summary": "Pos Indonesia defaulted following an uncured payment failure and a rejection of requested financial covenant waivers by sukuk holders."
+      },
+      "raw_output": "{\"issuer_name\": \"Pos Indonesia\", \"issuer_type\": \"quasi_sovereign\", \"country\": \"Indonesia\", \"stress_detected\": true, \"stress_category\": \"liquidity_shock\", \"severity_score\": 4, \"key_trigger_or_threshold\": \"failure to pay an ijarah return installment\", \"maturity_or_deadline\": \"21 September 2026\", \"evidence_quote\": \"downgraded to 'RD(idn)' on 21 September 2026 following an uncured failure to pay an ijarah return installment when due.\", \"analyst_summary\": \"The downgrade follows a failure to meet an ijarah return payment. Holders also rejected a waiver for financial covenant compliance.\"}",
+      "parsed": {
+        "issuer_name": "Pos Indonesia",
+        "issuer_type": "quasi_sovereign",
+        "country": "Indonesia",
+        "stress_detected": true,
+        "stress_category": "liquidity_shock",
+        "severity_score": 4,
+        "key_trigger_or_threshold": "failure to pay an ijarah return installment",
+        "maturity_or_deadline": "21 September 2026",
+        "evidence_quote": "downgraded to 'RD(idn)' on 21 September 2026 following an uncured failure to pay an ijarah return installment when due.",
+        "analyst_summary": "The downgrade follows a failure to meet an ijarah return payment. Holders also rejected a waiver for financial covenant compliance."
+      },
+      "valid_schema": true,
+      "quote_exact_match": true,
+      "latency_s": 9.08
+    },
+    {
+      "input_text": "Brazilian mall operator GSB was downgraded to 'C' after launching an exchange offer swapping USD 100 million of senior unsecured notes and subordinated perpetual notes (USD 150 million original face, USD 285 million carrying balance after deferred interest since 2015) for quotas in an affiliated property fund, Clear FII. Analysts classify the offer as a distressed debt exchange because it weakens repayment form and claim priority for holders; at year-end 2025 net adjusted leverage exceeded 20x, net LTV topped 100%, and net equity was negative.",
+      "gold": {
+        "issuer_name": "GSB",
+        "issuer_type": "corporate",
+        "country": "Brazil",
+        "stress_detected": true,
+        "stress_category": "distressed_exchange",
+        "severity_score": 4,
+        "key_trigger_or_threshold": "net adjusted leverage exceeded 20x",
+        "maturity_or_deadline": null,
+        "evidence_quote": "Analysts classify the offer as a distressed debt exchange because it weakens repayment form and claim priority for holders",
+        "analyst_summary": "GSB launched a distressed debt exchange to address high leverage, negative equity, and unsustainable LTV ratios."
+      },
+      "raw_output": "{\"issuer_name\": \"GSB\", \"issuer_type\": \"corporate\", \"country\": \"Brazil\", \"stress_detected\": true, \"stress_category\": \"distressed_exchange\", \"severity_score\": 5, \"key_trigger_or_threshold\": \"Negative equity, 20x leverage, 100% LTV\", \"maturity_or_deadline\": null, \"evidence_quote\": \"launching an exchange offer swapping USD 100 million of senior unsecured notes and subordinated perpetual notes (USD 150 million original face, USD 285 million carrying balance after deferred interest since 2015) for quotas in an affiliated property fund, Clear FII.\", \"analyst_summary\": \"GSB executed a distressed debt exchange to prioritize affiliated equity claims, resulting in negative equity and extreme leverage.\"}",
+      "parsed": {
+        "issuer_name": "GSB",
+        "issuer_type": "corporate",
+        "country": "Brazil",
+        "stress_detected": true,
+        "stress_category": "distressed_exchange",
+        "severity_score": 5,
+        "key_trigger_or_threshold": "Negative equity, 20x leverage, 100% LTV",
+        "maturity_or_deadline": null,
+        "evidence_quote": "launching an exchange offer swapping USD 100 million of senior unsecured notes and subordinated perpetual notes (USD 150 million original face, USD 285 million carrying balance after deferred interest since 2015) for quotas in an affiliated property fund, Clear FII.",
+        "analyst_summary": "GSB executed a distressed debt exchange to prioritize affiliated equity claims, resulting in negative equity and extreme leverage."
+      },
+      "valid_schema": true,
+      "quote_exact_match": true,
+      "latency_s": 10.31
+    },
+    {
+      "input_text": "Brazilian petrochemical producer Braskem was downgraded to 'C' after filing an injunction petition allowing it to suspend debt payments to financial creditors invited into a mediation proceeding. Credit analysts treat this standstill petition as a default-like restructuring step aimed at reshaping the capital structure, while Braskem held roughly USD 1 billion of cash (excluding Braskem Idesa) as of March 2026 amid projected negative free cash flow.",
+      "gold": {
+        "issuer_name": "Braskem",
+        "issuer_type": "corporate",
+        "country": "Brazil",
+        "stress_detected": true,
+        "stress_category": "liquidity_shock",
+        "severity_score": 4,
+        "key_trigger_or_threshold": "filing an injunction petition allowing it to suspend debt payments",
+        "maturity_or_deadline": null,
+        "evidence_quote": "filing an injunction petition allowing it to suspend debt payments to financial creditors invited into a mediation proceeding",
+        "analyst_summary": "Braskem is pursuing a default-like restructuring via an injunction to suspend debt payments amid negative free cash flow."
+      },
+      "raw_output": "{\"issuer_name\": \"Braskem\", \"issuer_type\": \"corporate\", \"country\": \"Brazil\", \"stress_detected\": true, \"stress_category\": \"distressed_exchange\", \"severity_score\": 4, \"key_trigger_or_threshold\": \"filing an injunction petition to suspend debt payments\", \"maturity_or_deadline\": \"March 2026\", \"evidence_quote\": \"filing an injunction petition allowing it to suspend debt payments to financial creditors invited into a mediation proceeding.\", \"analyst_summary\": \"Braskem filed an injunction to suspend debt payments, signaling a restructuring effort. The company has USD 1 billion in cash but faces negative cash flow pressures.\"}",
+      "parsed": {
+        "issuer_name": "Braskem",
+        "issuer_type": "corporate",
+        "country": "Brazil",
+        "stress_detected": true,
+        "stress_category": "distressed_exchange",
+        "severity_score": 4,
+        "key_trigger_or_threshold": "filing an injunction petition to suspend debt payments",
+        "maturity_or_deadline": "March 2026",
+        "evidence_quote": "filing an injunction petition allowing it to suspend debt payments to financial creditors invited into a mediation proceeding.",
+        "analyst_summary": "Braskem filed an injunction to suspend debt payments, signaling a restructuring effort. The company has USD 1 billion in cash but faces negative cash flow pressures."
+      },
+      "valid_schema": true,
+      "quote_exact_match": true,
+      "latency_s": 7.11
+    },
+    {
+      "input_text": "Argentine infrastructure group CLISA was downgraded to 'C' after announcing on 25 July 2024 that it would invoke the contractual grace period on its coupon payment due that date. At the same time, management entered discussions with bondholders to negotiate further amendments to existing bond terms and conditions amid steep contraction in construction revenue.",
+      "gold": {
+        "issuer_name": "CLISA",
+        "issuer_type": "corporate",
+        "country": "Argentina",
+        "stress_detected": true,
+        "stress_category": "liquidity_shock",
+        "severity_score": 3,
+        "key_trigger_or_threshold": "invoke the contractual grace period on its coupon payment",
+        "maturity_or_deadline": "25 July 2024",
+        "evidence_quote": "announcing on 25 July 2024 that it would invoke the contractual grace period on its coupon payment due that date",
+        "analyst_summary": "CLISA is currently negotiating with bondholders after invoking a grace period for a coupon payment amidst declining revenue."
+      },
+      "raw_output": "{\"issuer_name\": \"CLISA\", \"issuer_type\": \"corporate\", \"country\": \"Argentina\", \"stress_detected\": true, \"stress_category\": \"liquidity_shock\", \"severity_score\": 4, \"key_trigger_or_threshold\": \"coupon payment due\", \"maturity_or_deadline\": \"25 July 2024\", \"evidence_quote\": \"invoked the contractual grace period on its coupon payment due that date\", \"analyst_summary\": \"CLISA defaulted on its coupon payment and is seeking bondholder amendments amid revenue contraction.\"}",
+      "parsed": {
+        "issuer_name": "CLISA",
+        "issuer_type": "corporate",
+        "country": "Argentina",
+        "stress_detected": true,
+        "stress_category": "liquidity_shock",
+        "severity_score": 4,
+        "key_trigger_or_threshold": "coupon payment due",
+        "maturity_or_deadline": "25 July 2024",
+        "evidence_quote": "invoked the contractual grace period on its coupon payment due that date",
+        "analyst_summary": "CLISA defaulted on its coupon payment and is seeking bondholder amendments amid revenue contraction."
+      },
+      "valid_schema": true,
+      "quote_exact_match": false,
+      "latency_s": 5.95
+    },
+    {
+      "input_text": "Following Sri Lanka's sovereign crisis, authorities completed an external debt restructuring coordinated across official bilateral creditors (chaired by France, India, and Japan) and private bondholders. Under the restructuring terms, projected external debt service relative to GDP is cut in half over the coming decade, and external and total debt stocks decline by 27 and 34 percentage points of GDP, respectively.",
+      "gold": {
+        "issuer_name": "Sri Lanka",
+        "issuer_type": "sovereign",
+        "country": "Sri Lanka",
+        "stress_detected": true,
+        "stress_category": "distressed_exchange",
+        "severity_score": 5,
+        "key_trigger_or_threshold": "sovereign crisis",
+        "maturity_or_deadline": null,
+        "evidence_quote": "authorities completed an external debt restructuring coordinated across official bilateral creditors (chaired by France, India, and Japan) and private bondholders",
+        "analyst_summary": "Sri Lanka completed a comprehensive sovereign debt restructuring involving both official and private creditors to reduce debt-to-GDP ratios."
+      },
+      "raw_output": "{\"issuer_name\": \"Sri Lanka\", \"issuer_type\": \"sovereign\", \"country\": \"Sri Lanka\", \"stress_detected\": true, \"stress_category\": \"distressed_exchange\", \"severity_score\": 3, \"key_trigger_or_threshold\": \"external debt service relative to GDP cut in half\", \"maturity_or_deadline\": null, \"evidence_quote\": \"completed an external debt restructuring coordinated across official bilateral creditors (chaired by France, India, and Japan) and private bondholders.\", \"analyst_summary\": \"Sri Lanka executed a comprehensive debt restructuring to reduce service burdens and debt levels. The plan involves significant cuts in debt-to-GDP ratios.\"}",
+      "parsed": {
+        "issuer_name": "Sri Lanka",
+        "issuer_type": "sovereign",
+        "country": "Sri Lanka",
+        "stress_detected": true,
+        "stress_category": "distressed_exchange",
+        "severity_score": 3,
+        "key_trigger_or_threshold": "external debt service relative to GDP cut in half",
+        "maturity_or_deadline": null,
+        "evidence_quote": "completed an external debt restructuring coordinated across official bilateral creditors (chaired by France, India, and Japan) and private bondholders.",
+        "analyst_summary": "Sri Lanka executed a comprehensive debt restructuring to reduce service burdens and debt levels. The plan involves significant cuts in debt-to-GDP ratios."
+      },
+      "valid_schema": true,
+      "quote_exact_match": true,
+      "latency_s": 6.87
+    },
+    {
+      "input_text": "China Vanke was downgraded to 'RD' in December 2025 after the grace period expired uncured on a CNY 2 billion onshore bond that had matured on 15 December 2025, alongside roughly CNY 7 billion of capital-market debt maturing across December 2025 and January 2026. Analysts warned that no upgrade is expected for offshore financing arm Vanke Real Estate (Hong Kong) because a cross-default clause can be triggered by China Vanke's bond payment default.",
+      "gold": {
+        "issuer_name": "China Vanke",
+        "issuer_type": "corporate",
+        "country": "China",
+        "stress_detected": true,
+        "stress_category": "maturity_wall",
+        "severity_score": 5,
+        "key_trigger_or_threshold": "grace period expired uncured",
+        "maturity_or_deadline": "15 December 2025",
+        "evidence_quote": "the grace period expired uncured on a CNY 2 billion onshore bond that had matured on 15 December 2025",
+        "analyst_summary": "China Vanke defaulted after failing to meet bond obligations, raising risks of cross-defaults for its offshore subsidiaries."
+      },
+      "raw_output": "{\"issuer_name\": \"China Vanke\", \"issuer_type\": \"corporate\", \"country\": \"China\", \"stress_detected\": true, \"stress_category\": \"maturity_wall\", \"severity_score\": 5, \"key_trigger_or_threshold\": \"CNY 2 billion onshore bond maturity\", \"maturity_or_deadline\": \"15 December 2025\", \"evidence_quote\": \"downgraded to 'RD' in December 2025 after the grace period expired uncured on a CNY 2 billion onshore bond that had matured on 15 December 2025\", \"analyst_summary\": \"Vanke defaulted on a CNY 2 billion bond, triggering a downgrade and cross-default risks. The company faces a significant maturity wall in December 2025.\"}",
+      "parsed": {
+        "issuer_name": "China Vanke",
+        "issuer_type": "corporate",
+        "country": "China",
+        "stress_detected": true,
+        "stress_category": "maturity_wall",
+        "severity_score": 5,
+        "key_trigger_or_threshold": "CNY 2 billion onshore bond maturity",
+        "maturity_or_deadline": "15 December 2025",
+        "evidence_quote": "downgraded to 'RD' in December 2025 after the grace period expired uncured on a CNY 2 billion onshore bond that had matured on 15 December 2025",
+        "analyst_summary": "Vanke defaulted on a CNY 2 billion bond, triggering a downgrade and cross-default risks. The company faces a significant maturity wall in December 2025."
+      },
+      "valid_schema": true,
+      "quote_exact_match": true,
+      "latency_s": 8.26
+    },
+    {
+      "input_text": "Brazilian carrier Azul was downgraded to 'CCC-' after failing to secure planned liquidity sources to cover negative free cash flow during the first half of 2025, including a targeted USD 200 million follow-on equity raise and credit lines such as ABGF-backed facilities. To bridge near-term cash burn, Azul arranged roughly BRL 600 million in six-month secured notes from existing bondholders backed by credit and debit card receivables.",
+      "gold": {
+        "issuer_name": "Azul",
+        "issuer_type": "corporate",
+        "country": "Brazil",
+        "stress_detected": true,
+        "stress_category": "liquidity_shock",
+        "severity_score": 3,
+        "key_trigger_or_threshold": "failing to secure planned liquidity sources",
+        "maturity_or_deadline": null,
+        "evidence_quote": "failing to secure planned liquidity sources to cover negative free cash flow during the first half of 2025",
+        "analyst_summary": "Azul faces liquidity pressure due to failed capital raises and has resorted to secured notes to bridge cash burn."
+      },
+      "raw_output": "{\"issuer_name\": \"Azul\", \"issuer_type\": \"corporate\", \"country\": \"Brazil\", \"stress_detected\": true, \"stress_category\": \"liquidity_shock\", \"severity_score\": 4, \"key_trigger_or_threshold\": \"failure to secure planned liquidity sources\", \"maturity_or_deadline\": \"first half of 2025\", \"evidence_quote\": \"failing to secure planned liquidity sources to cover negative free cash flow during the first half of 2025\", \"analyst_summary\": \"Azul's failure to secure necessary liquidity sources led to a downgrade. The company resorted to selling secured notes to bridge cash flow gaps.\"}",
+      "parsed": {
+        "issuer_name": "Azul",
+        "issuer_type": "corporate",
+        "country": "Brazil",
+        "stress_detected": true,
+        "stress_category": "liquidity_shock",
+        "severity_score": 4,
+        "key_trigger_or_threshold": "failure to secure planned liquidity sources",
+        "maturity_or_deadline": "first half of 2025",
+        "evidence_quote": "failing to secure planned liquidity sources to cover negative free cash flow during the first half of 2025",
+        "analyst_summary": "Azul's failure to secure necessary liquidity sources led to a downgrade. The company resorted to selling secured notes to bridge cash flow gaps."
+      },
+      "valid_schema": true,
+      "quote_exact_match": true,
+      "latency_s": 6.76
+    },
+    {
+      "input_text": "Bolivia's sovereign rating was downgraded to 'CCC-' amid critically depleted external liquidity buffers. The central bank held roughly USD 47 million in hard-currency reserves entering 2025, far below upcoming sovereign debt-service obligations cited in the review, including USD 110 million in coupon payments.",
+      "gold": {
+        "issuer_name": "Bolivia",
+        "issuer_type": "sovereign",
+        "country": "Bolivia",
+        "stress_detected": true,
+        "stress_category": "liquidity_shock",
+        "severity_score": 4,
+        "key_trigger_or_threshold": "critically depleted external liquidity buffers",
+        "maturity_or_deadline": null,
+        "evidence_quote": "The central bank held roughly USD 47 million in hard-currency reserves entering 2025, far below upcoming sovereign debt-service obligations",
+        "analyst_summary": "Bolivia's sovereign rating was downgraded due to a severe depletion of hard-currency reserves relative to debt obligations."
+      },
+      "raw_output": "{\"issuer_name\": \"Bolivia\", \"issuer_type\": \"sovereign\", \"country\": \"Bolivia\", \"stress_detected\": true, \"stress_category\": \"liquidity_shock\", \"severity_score\": 5, \"key_trigger_or_threshold\": \"external liquidity buffers\", \"maturity_or_deadline\": \"2025\", \"evidence_quote\": \"Bolivia's sovereign rating was downgraded to 'CCC-' amid critically depleted external liquidity buffers.\", \"analyst_summary\": \"Bolivia faces a severe liquidity crisis with reserves far below upcoming debt-service obligations. The downgrade reflects systemic insolvency risks.\"}",
+      "parsed": {
+        "issuer_name": "Bolivia",
+        "issuer_type": "sovereign",
+        "country": "Bolivia",
+        "stress_detected": true,
+        "stress_category": "liquidity_shock",
+        "severity_score": 5,
+        "key_trigger_or_threshold": "external liquidity buffers",
+        "maturity_or_deadline": "2025",
+        "evidence_quote": "Bolivia's sovereign rating was downgraded to 'CCC-' amid critically depleted external liquidity buffers.",
+        "analyst_summary": "Bolivia faces a severe liquidity crisis with reserves far below upcoming debt-service obligations. The downgrade reflects systemic insolvency risks."
+      },
+      "valid_schema": true,
+      "quote_exact_match": true,
+      "latency_s": 6.35
+    },
+    {
+      "input_text": "Mexican REIT Fibra Soma's proposed 2026 debt issuance leaves approximately 66% of its debt denominated in unhedged US dollars compared with 44% of revenue earned in US dollars, creating foreign-exchange exposure. Net leverage is forecast to stay above 6.0x in 2026 before easing toward 5.5x in 2027, though liquidity remains supported by over MXN 5.5 billion in undrawn revolving credit facilities.",
+      "gold": {
+        "issuer_name": "Fibra Soma",
+        "issuer_type": "corporate",
+        "country": "Mexico",
+        "stress_detected": true,
+        "stress_category": "fx_mismatch",
+        "severity_score": 2,
+        "key_trigger_or_threshold": "66% of its debt denominated in unhedged US dollars compared with 44% of revenue earned in US dollars",
+        "maturity_or_deadline": "2026",
+        "evidence_quote": "66% of its debt denominated in unhedged US dollars compared with 44% of revenue earned in US dollars, creating foreign-exchange exposure.",
+        "analyst_summary": "The issuer faces elevated foreign-exchange exposure due to a significant mismatch between unhedged US dollar debt and US dollar-denominated revenue."
+      },
+      "raw_output": "{\"issuer_name\": \"Fibra Soma\", \"issuer_type\": \"corporate\", \"country\": \"Mexico\", \"stress_detected\": true, \"stress_category\": \"fx_mismatch\", \"severity_score\": 3, \"key_trigger_or_threshold\": \"66% debt in USD vs 44% revenue in USD\", \"maturity_or_deadline\": \"2026\", \"evidence_quote\": \"leaves approximately 66% of its debt denominated in unhedged US dollars compared with 44% of revenue earned in US dollars\", \"analyst_summary\": \"High USD debt exposure relative to revenue creates significant FX risk. Liquidity remains strong with undrawn facilities.\"}",
+      "parsed": {
+        "issuer_name": "Fibra Soma",
+        "issuer_type": "corporate",
+        "country": "Mexico",
+        "stress_detected": true,
+        "stress_category": "fx_mismatch",
+        "severity_score": 3,
+        "key_trigger_or_threshold": "66% debt in USD vs 44% revenue in USD",
+        "maturity_or_deadline": "2026",
+        "evidence_quote": "leaves approximately 66% of its debt denominated in unhedged US dollars compared with 44% of revenue earned in US dollars",
+        "analyst_summary": "High USD debt exposure relative to revenue creates significant FX risk. Liquidity remains strong with undrawn facilities."
+      },
+      "valid_schema": true,
+      "quote_exact_match": true,
+      "latency_s": 7.06
+    },
+    {
+      "input_text": "The Republic of Indonesia's proposed US-dollar sukuk received a 'BBB' rating, ranking equally with other unsecured and unsubordinated marketable external debt of the sovereign. As standard protection for investors, the sukuk documentation contains a binding negative pledge provision restricting the government from pledging priority security ahead of sukuk holders, with no breach reported.",
+      "gold": {
+        "issuer_name": "Republic of Indonesia",
+        "issuer_type": "sovereign",
+        "country": "Indonesia",
+        "stress_detected": false,
+        "stress_category": "none",
+        "severity_score": 1,
+        "key_trigger_or_threshold": null,
+        "maturity_or_deadline": null,
+        "evidence_quote": null,
+        "analyst_summary": "The sovereign's sukuk issuance features standard negative pledge protections with no reported breaches or evidence of stress."
+      },
+      "raw_output": "{\"issuer_name\": \"Republic of Indonesia\", \"issuer_type\": \"sovereign\", \"country\": \"Indonesia\", \"stress_detected\": false, \"stress_category\": \"none\", \"severity_score\": 1, \"key_trigger_or_threshold\": null, \"maturity_or_deadline\": null, \"evidence_quote\": null, \"analyst_summary\": \"The sovereign issued a rated sukuk with standard negative pledge protections. No breach of these protections has been reported.\"}",
+      "parsed": {
+        "issuer_name": "Republic of Indonesia",
+        "issuer_type": "sovereign",
+        "country": "Indonesia",
+        "stress_detected": false,
+        "stress_category": "none",
+        "severity_score": 1,
+        "key_trigger_or_threshold": null,
+        "maturity_or_deadline": null,
+        "evidence_quote": null,
+        "analyst_summary": "The sovereign issued a rated sukuk with standard negative pledge protections. No breach of these protections has been reported."
+      },
+      "valid_schema": true,
+      "quote_exact_match": null,
+      "latency_s": 4.88
+    },
+    {
+      "input_text": "China Three Gorges International (CTGIL) received an 'A' rating on its proposed Euro notes, backed by strong standalone cash flow visibility and robust funding access with net leverage around 3.0x-3.2x. Hard-currency cash inflows from AA- or higher jurisdictions cover hard-currency interest above 1.5x despite 90% hard-currency debt. Documentation notes that any hypothetical default by CTGIL would trigger cross-default provisions in parent CTG's USD 2.4 billion offshore bonds.",
+      "gold": {
+        "issuer_name": "China Three Gorges International",
+        "issuer_type": "corporate",
+        "country": "China",
+        "stress_detected": false,
+        "stress_category": "none",
+        "severity_score": 1,
+        "key_trigger_or_threshold": null,
+        "maturity_or_deadline": null,
+        "evidence_quote": null,
+        "analyst_summary": "The issuer maintains strong cash flow visibility and adequate hard-currency interest coverage. Cross-default clauses mentioned are standard documentation and not indicative of active stress."
+      },
+      "raw_output": "{\"issuer_name\": \"China Three Gorges International\", \"issuer_type\": \"corporate\", \"country\": \"China\", \"stress_detected\": false, \"stress_category\": \"none\", \"severity_score\": 1, \"key_trigger_or_threshold\": null, \"maturity_or_deadline\": null, \"evidence_quote\": null, \"analyst_summary\": \"CTGIL maintains strong credit metrics and liquidity coverage. Cross-default provisions are in place but not currently active.\"}",
+      "parsed": {
+        "issuer_name": "China Three Gorges International",
+        "issuer_type": "corporate",
+        "country": "China",
+        "stress_detected": false,
+        "stress_category": "none",
+        "severity_score": 1,
+        "key_trigger_or_threshold": null,
+        "maturity_or_deadline": null,
+        "evidence_quote": null,
+        "analyst_summary": "CTGIL maintains strong credit metrics and liquidity coverage. Cross-default provisions are in place but not currently active."
+      },
+      "valid_schema": true,
+      "quote_exact_match": null,
+      "latency_s": 4.88
+    },
+    {
+      "input_text": "Chilean state-linked operator Empresa de Transporte de Pasajeros Metro S.A. received a final 'A-' rating on its CHF 155 million senior unsecured Swiss-law bond, equalized with Chile's 'A-' Stable sovereign rating. Standard bond covenants include a negative pledge clause and cross-default language without financial ratio covenants or rating triggers, and exchange-rate risk from Swiss francs to US dollars is hedged via a cross-currency swap to maturity.",
+      "gold": {
+        "issuer_name": "Empresa de Transporte de Pasajeros Metro S.A.",
+        "issuer_type": "quasi_sovereign",
+        "country": "Chile",
+        "stress_detected": false,
+        "stress_category": "none",
+        "severity_score": 1,
+        "key_trigger_or_threshold": null,
+        "maturity_or_deadline": null,
+        "evidence_quote": null,
+        "analyst_summary": "The bond issuance includes standard covenants without financial triggers, and exchange-rate risk is mitigated through a cross-currency swap."
+      },
+      "raw_output": "{\"issuer_name\": \"Empresa de Transporte de Pasajeros Metro S.A.\", \"issuer_type\": \"quasi_sovereign\", \"country\": \"Chile\", \"stress_detected\": false, \"stress_category\": \"none\", \"severity_score\": 1, \"key_trigger_or_threshold\": null, \"maturity_or_deadline\": null, \"evidence_quote\": null, \"analyst_summary\": \"The issuer received a stable rating aligned with the sovereign. The bond has negative pledge and cross-default provisions but is hedged against FX risk.\"}",
+      "parsed": {
+        "issuer_name": "Empresa de Transporte de Pasajeros Metro S.A.",
+        "issuer_type": "quasi_sovereign",
+        "country": "Chile",
+        "stress_detected": false,
+        "stress_category": "none",
+        "severity_score": 1,
+        "key_trigger_or_threshold": null,
+        "maturity_or_deadline": null,
+        "evidence_quote": null,
+        "analyst_summary": "The issuer received a stable rating aligned with the sovereign. The bond has negative pledge and cross-default provisions but is hedged against FX risk."
+      },
+      "valid_schema": true,
+      "quote_exact_match": null,
+      "latency_s": 5.65
+    },
+    {
+      "input_text": "In October 2026, Fitch affirmed Peru's Long-Term Issuer Default Ratings at 'BBB' with a Stable Outlook. The sovereign rating is underpinned by strong external liquidity buffers, a multi-year record of macroeconomic stability, and comparatively low public debt relative to 'BBB' peers, offsetting weaker governance metrics and a narrow tax base.",
+      "gold": {
+        "issuer_name": "Peru",
+        "issuer_type": "sovereign",
+        "country": "Peru",
+        "stress_detected": false,
+        "stress_category": "none",
+        "severity_score": 1,
+        "key_trigger_or_threshold": null,
+        "maturity_or_deadline": null,
+        "evidence_quote": null,
+        "analyst_summary": "Fitch affirmed Peru's 'BBB' rating, citing strong external liquidity and macroeconomic stability as factors offsetting governance and tax base challenges."
+      },
+      "raw_output": "{\"issuer_name\": \"Peru\", \"issuer_type\": \"sovereign\", \"country\": \"Peru\", \"stress_detected\": false, \"stress_category\": \"none\", \"severity_score\": 1, \"key_trigger_or_threshold\": null, \"maturity_or_deadline\": null, \"evidence_quote\": null, \"analyst_summary\": \"Peru's sovereign rating remains stable, supported by strong liquidity and macroeconomic stability.\"}",
+      "parsed": {
+        "issuer_name": "Peru",
+        "issuer_type": "sovereign",
+        "country": "Peru",
+        "stress_detected": false,
+        "stress_category": "none",
+        "severity_score": 1,
+        "key_trigger_or_threshold": null,
+        "maturity_or_deadline": null,
+        "evidence_quote": null,
+        "analyst_summary": "Peru's sovereign rating remains stable, supported by strong liquidity and macroeconomic stability."
+      },
+      "valid_schema": true,
+      "quote_exact_match": null,
+      "latency_s": 4.65
+    },
+    {
+      "input_text": "Chilean LNG regasification operator GNL Quintero S.A. had its 'A-' rating and senior unsecured notes affirmed with a Stable Outlook in November 2026. Supported by predictable tolling-tariff revenues and approximately USD 130 million of annual note amortization through 2029, gross debt-to-EBITDA declined to 1.4x as of 30 June 2026 from 1.7x at year-end 2025 and is projected to drop near 0.7x by end-2027.",
+      "gold": {
+        "issuer_name": "GNL Quintero S.A.",
+        "issuer_type": "corporate",
+        "country": "Chile",
+        "stress_detected": false,
+        "stress_category": "none",
+        "severity_score": 1,
+        "key_trigger_or_threshold": null,
+        "maturity_or_deadline": "2029",
+        "evidence_quote": null,
+        "analyst_summary": "The issuer's credit profile is supported by predictable revenues and a declining gross debt-to-EBITDA trend, leading to a stable outlook."
+      },
+      "raw_output": "{\"issuer_name\": \"GNL Quintero S.A.\", \"issuer_type\": \"corporate\", \"country\": \"Chile\", \"stress_detected\": false, \"stress_category\": \"none\", \"severity_score\": 1, \"key_trigger_or_threshold\": null, \"maturity_or_deadline\": \"2026-11-01\", \"evidence_quote\": null, \"analyst_summary\": \"GNL Quintero maintains strong credit metrics with declining leverage and stable ratings.\"}",
+      "parsed": {
+        "issuer_name": "GNL Quintero S.A.",
+        "issuer_type": "corporate",
+        "country": "Chile",
+        "stress_detected": false,
+        "stress_category": "none",
+        "severity_score": 1,
+        "key_trigger_or_threshold": null,
+        "maturity_or_deadline": "2026-11-01",
+        "evidence_quote": null,
+        "analyst_summary": "GNL Quintero maintains strong credit metrics with declining leverage and stable ratings."
+      },
+      "valid_schema": true,
+      "quote_exact_match": null,
+      "latency_s": 5.29
+    },
+    {
+      "input_text": "Uruguay's sovereign rating was affirmed at 'BBB' with a Stable Outlook in September 2026. External liquidity remained comfortable, with international reserves covering roughly 8.5 months of external payments in 2025, while the fiscal deficit is projected to widen modestly to 1.3% in 2026 amid higher fuel costs.",
+      "gold": {
+        "issuer_name": "Uruguay",
+        "issuer_type": "sovereign",
+        "country": "Uruguay",
+        "stress_detected": false,
+        "stress_category": "none",
+        "severity_score": 1,
+        "key_trigger_or_threshold": null,
+        "maturity_or_deadline": null,
+        "evidence_quote": null,
+        "analyst_summary": "Uruguay's 'BBB' rating remains stable with comfortable external liquidity buffers, despite a projected modest widening of the fiscal deficit."
+      },
+      "raw_output": "{\"issuer_name\": \"Uruguay\", \"issuer_type\": \"sovereign\", \"country\": \"Uruguay\", \"stress_detected\": false, \"stress_category\": \"none\", \"severity_score\": 1, \"key_trigger_or_threshold\": null, \"maturity_or_deadline\": null, \"evidence_quote\": null, \"analyst_summary\": \"Uruguay's sovereign rating remains stable with sufficient reserves and manageable fiscal pressures.\"}",
+      "parsed": {
+        "issuer_name": "Uruguay",
+        "issuer_type": "sovereign",
+        "country": "Uruguay",
+        "stress_detected": false,
+        "stress_category": "none",
+        "severity_score": 1,
+        "key_trigger_or_threshold": null,
+        "maturity_or_deadline": null,
+        "evidence_quote": null,
+        "analyst_summary": "Uruguay's sovereign rating remains stable with sufficient reserves and manageable fiscal pressures."
+      },
+      "valid_schema": true,
+      "quote_exact_match": null,
+      "latency_s": 4.7
+    }
+  ]
+}
